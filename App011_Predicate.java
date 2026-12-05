@@ -3,7 +3,7 @@
 import java.util.Scanner;
 import java.util.function.Predicate;
 
-public class App011{
+public class App011_Predicate{
     public static void main(String[] args) {
          Predicate<Integer> p = (no)->no%2==0;
          IO.print("Enter a number : ");
