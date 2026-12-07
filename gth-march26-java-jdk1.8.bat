@@ -1,4 +1,4 @@
-```bat
+
 @echo off
 setlocal EnableExtensions
 
@@ -137,4 +137,3 @@ echo Check the error messages above.
 echo.
 pause
 exit /b 1
-```
