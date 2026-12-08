@@ -14,7 +14,7 @@ public class App025_allMatch{
         if(result){
             IO.print("Collection contains all even numbers");
         }else{
-            IO.print("Collection contains odd numbers");
+            IO.print("Collection contains some odd numbers");
         }
     }
 }
