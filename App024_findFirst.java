@@ -6,16 +6,16 @@
 import java.util.List;
 import java.util.Optional;
 
-public class App024_findFirst{
+public class App024_findFirst {
     public static void main(String[] args) {
-        Optional<Integer> optional = List.of(10,20,30,40,50,60).stream().findFirst();
-        if(optional.isPresent()){
+        Optional<Integer> optional = List.of(10, 20, 30, 40, 50, 60).stream().findFirst();
+        if (optional.isPresent()) {
             IO.print(optional.get());
-        }else{
+        } else {
             IO.print("Collection has no data");
         }
     }
 }
 /*
-10
-*/
+ * 10
+ */
